@@ -65,6 +65,12 @@ body.lock{overflow:hidden}
 .hero .rise{opacity:1;transform:none;transition:opacity .9s ease .2s,transform .9s ease .2s}
 body.lock .hero .rise{opacity:0;transform:translateY(16px)}
 
+@media (min-width:901px) and (max-width:1280px){
+ .hero .bar nav{display:none}
+ .hero .menu-btn{display:block;margin-left:40px}
+ .hero .mnav.open{display:block;background:none;padding:0 0 12px var(--off);position:relative}
+ .hero .mnav a{display:inline-block;margin-right:24px;color:#fff;font-size:15.5px;opacity:.8;padding:6px 0}
+}
 @media (max-width:900px){
  .hero{padding-bottom:40px}
  .hero .bg{display:none}
