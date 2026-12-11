@@ -35,7 +35,10 @@ input,select,textarea,button{font:inherit}
 .tl:hover{color:var(--navy)}
 
 /* footer */
-.foot{background:var(--navy);color:#fff;padding:72px 0 64px}
+.foot{background:var(--navy);color:#fff;padding:80px 0 64px}
+.foot .wrap.tagwrap{display:block;margin-bottom:64px}
+.foot .tag{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5vw,72px);line-height:1.05;color:#fff;letter-spacing:-.01em}
+.foot .tag span{color:var(--gold)}
 .foot .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
 .foot img{height:64px;width:auto}
 .foot b{display:block;font-size:14px;margin-bottom:14px}
@@ -57,6 +60,7 @@ input,select,textarea,button{font:inherit}
  .mnav.open{display:block;background:var(--navy);padding:6px 22px 22px}
  .mnav a{display:block;color:#fff;font-size:18px;padding:12px 0;opacity:.85}
  .foot .wrap{grid-template-columns:1fr 1fr}
+ .foot .wrap.tagwrap{margin-bottom:44px}
  .foot .wrap>div:first-child{grid-column:1/-1}
  .split{grid-template-columns:1fr!important;min-height:0}
  .split .pic{order:-1;height:280px;min-height:0}

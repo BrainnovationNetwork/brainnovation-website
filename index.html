@@ -57,8 +57,15 @@ a.face:hover .more{background:var(--blue)}
 .intro .in{position:relative;height:100%;display:flex;flex-direction:column;padding:34px var(--off)}
 .intro .ilogo{height:64px;width:auto;align-self:flex-start}
 .intro h2{margin:auto 0;color:#fff;font-size:clamp(44px,5.2vw,76px);line-height:1.25;font-weight:400}
-.intro .w{display:inline-block;transition:opacity .22s ease,transform .22s ease}
-.intro .w.out{opacity:0;transform:translateY(14px)}
+.intro .w{display:inline-block;transition:opacity .45s ease,transform .45s ease}
+.intro .w.out{opacity:0;transform:translateY(-12px)}
+.intro .w.pre{opacity:0;transform:translateY(16px);transition:none}
+.intro .ev{transition:color 1s ease .35s}
+.intro .w.final .ev{color:var(--gold)}
+.intro .w.final{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.intro .spark{display:inline-block;width:1em;height:1em;vertical-align:-.12em;margin-left:.2em;opacity:0;transform:scale(.4) rotate(-30deg);transition:opacity .6s ease .5s,transform .9s cubic-bezier(.2,1.4,.4,1) .5s}
+.intro .w.final .spark{opacity:1;transform:none;animation:beat 1.5s ease-in-out 1.5s 2}
+@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.12)}24%{transform:scale(1)}36%{transform:scale(1.07)}50%{transform:scale(1)}}
 .intro.done{opacity:0;visibility:hidden}
 .intro .skip{position:absolute;right:var(--off);bottom:30px;font-size:14px;color:rgba(255,255,255,.7);background:none;border:0;cursor:pointer}
 body.lock{overflow:hidden}
@@ -98,7 +105,7 @@ body.lock .hero .rise{opacity:0;transform:translateY(16px)}
 }
 </style></head><body>
 <div class="intro" aria-hidden="true"><img src="hero-current-site.jpg" alt=""><div class="shade"></div>
- <div class="in"><img class="ilogo" src="logo-white.png" alt=""><h2>Brain Health is<br><span class="w">Everything Health</span></h2></div>
+ <div class="in"><img class="ilogo" src="logo-white.png" alt=""><h2>Brain Health is<br><span class="w"><span class="wt">Mental Health</span></span></h2></div>
  <button class="skip" type="button" tabindex="-1">Skip</button></div>
 <section class="hero">
  <div class="bg"><img src="woman-outdoors-cool.jpg" alt=""></div>
@@ -107,7 +114,7 @@ body.lock .hero .rise{opacity:0;transform:translateY(16px)}
   <a class="back" href="#"></a>
   <h1>What brings you to Brainnovation Network?</h1>
   <p class="lede">Brainnovation Network brings people, clinicians, technology and organizations together around brain and nervous system health. <a href="#about">Learn more about us</a></p>
-  <nav class="list" aria-label="Choose what brings you here"><a class="row" href="find-care.html"><img src="t-care-headband.jpg" alt="" style="object-position:38% center"><span><b>I'm looking for care</b><small>Find a clinician near you</small></span><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 8h27M21 1.5l7 6.5-7 6.5"/></svg></a><a class="row" href="for-clinicians.html"><img src="t-balance-platform.jpg" alt="" style="object-position:78% 30%"><span><b>I'm a clinician or run a practice</b><small>List your practice and grow your service</small></span><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 8h27M21 1.5l7 6.5-7 6.5"/></svg></a><a class="row" href="for-neurotech.html"><img src="t-lounge-chair.jpg" alt="" style="object-position:center 60%"><span><b>I make neurotechnology</b><small>Get reviewed and placed with our partners</small></span><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 8h27M21 1.5l7 6.5-7 6.5"/></svg></a><a class="row" href="for-organizations.html"><img src="t-seniors-group.jpg" alt="" style="object-position:center 60%"><span><b>I'm with an organization</b><small>Senior living, sports, schools and employers</small></span><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 8h27M21 1.5l7 6.5-7 6.5"/></svg></a></nav>
+  <nav class="list" aria-label="Choose what brings you here"><a class="row" href="find-care.html"><img src="t-care-headband.jpg" alt="" style="object-position:38% center"><span><b>I'm looking for care</b><small>Find a clinician near you</small></span><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 8h27M21 1.5l7 6.5-7 6.5"/></svg></a><a class="row" href="for-clinicians.html"><img src="t-balance-platform.jpg" alt="" style="object-position:78% 30%"><span><b>I'm a clinician or run a practice</b><small>List your practice and grow your service</small></span><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 8h27M21 1.5l7 6.5-7 6.5"/></svg></a><a class="row" href="for-neurotech.html"><img src="t-lounge-chair.jpg" alt="" style="object-position:center 60%"><span><b>I have a Brain Health product</b><small>Get reviewed and placed with our partners</small></span><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 8h27M21 1.5l7 6.5-7 6.5"/></svg></a><a class="row" href="for-organizations.html"><img src="t-seniors-group.jpg" alt="" style="object-position:center 60%"><span><b>I'm with an organization</b><small>Senior living, sports, schools and employers</small></span><svg viewBox="0 0 30 16" aria-hidden="true"><path d="M1 8h27M21 1.5l7 6.5-7 6.5"/></svg></a></nav>
  </div>
 </section>
 <section class="split about" id="about">
@@ -135,7 +142,7 @@ body.lock .hero .rise{opacity:0;transform:translateY(16px)}
  </div>
  <div class="pic"><img class="ph" src="seniors-laughing.jpg" alt="Friends laughing together on a bench"></div>
 </section>
-<footer class="foot"><div class="wrap">
+<footer class="foot"><div class="wrap tagwrap"><p class="tag">Brain Health is <span>Everything</span></p></div><div class="wrap">
  <div><a href="index.html"><img src="logo-white.png" alt="Brainnovation Network" width="720" height="262"></a></div>
  <div><b>Find care</b><a href="find-care.html">Provider directory</a><a href="https://brainnovationnetwork.com/">The Hub</a><a href="find-care.html#programs">Programs</a></div>
  <div><b>Work with us</b><a href="for-clinicians.html">Clinicians</a><a href="for-neurotech.html">Neurotechnology companies</a><a href="for-organizations.html">Organizations</a></div>
@@ -150,7 +157,7 @@ body.lock .hero .rise{opacity:0;transform:translateY(16px)}
 })();
 </script><script>
 (function(){
- var L={"find": ["Continue looking for care", "find-care.html"], "clin": ["Continue as a clinician", "for-clinicians.html"], "tech": ["Continue as a neurotechnology company", "for-neurotech.html"], "org": ["Continue as an organization", "for-organizations.html"]};
+ var L={"find": ["Continue looking for care", "find-care.html"], "clin": ["Continue as a clinician", "for-clinicians.html"], "tech": ["Continue with your Brain Health product", "for-neurotech.html"], "org": ["Continue as an organization", "for-organizations.html"]};
  try{var k=localStorage.getItem('bnPath');if(k&&L[k]){var a=document.querySelector('.back');a.textContent=L[k][0]+' \u2192';a.href=L[k][1];a.classList.add('show');}}catch(e){}
  var intro=document.querySelector('.intro');if(!intro)return;
  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -158,13 +165,15 @@ body.lock .hero .rise{opacity:0;transform:translateY(16px)}
  try{seen=!!sessionStorage.getItem('bnIntro');sessionStorage.setItem('bnIntro','1')}catch(e){}
  if(reduce||(seen&&!force)){intro.remove();return;}
  document.body.classList.add('lock');
- var w=intro.querySelector('.w'),words=['Mental Health','Physical Health','Metabolic Health','Social Health','Cognitive Health','Everything Health'];
+ var w=intro.querySelector('.w'),wt=w.querySelector('.wt'),words=['Mental Health','Physical Health','Metabolic Health','Social Health','Cognitive Health'];
+ var SPARK='<svg class="spark" viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke-linecap="round" stroke-width="4.8"><path stroke="#4580C2" d="M50.0 44.1L50.0 23.9"/><path stroke="#76CABB" d="M50.0 11.9L50.0 8.0"/><path stroke="#FDBC3F" d="M54.4 45.6L64.6 35.4"/><path stroke="#87D5F6" d="M69.3 30.7L74.4 25.6"/><path stroke="#76CABB" d="M56.9 50.0L76.4 50.0"/><path stroke="#F16E96" d="M84.5 50.0L93.6 50.0"/><path stroke="#3E6DB5" d="M54.2 54.2L63.1 63.1"/><path stroke="#87D5F6" d="M67.5 67.5L75.9 75.9"/><path stroke="#F16E96" d="M50.0 55.7L50.0 67.2"/><path stroke="#FDBC3F" d="M34.4 50.0L23.0 50.0"/><path stroke="#87D5F6" d="M45.7 45.7L34.5 34.5"/></svg>';
  var timers=[],ended=false;
  function finish(){if(ended)return;ended=true;timers.forEach(clearTimeout);intro.classList.add('done');document.body.classList.remove('lock');setTimeout(function(){intro.remove()},1000);['click','keydown','wheel','touchstart'].forEach(function(e){window.removeEventListener(e,finish)});}
- function show(i){w.classList.add('out');timers.push(setTimeout(function(){w.textContent=words[i];w.classList.remove('out')},220));}
- w.textContent='Everything Health';
- var t=650;for(var i=0;i<words.length;i++){(function(i){timers.push(setTimeout(function(){show(i)},t))})(i);t+=i<words.length-1?520:0;}
- timers.push(setTimeout(finish,t+1500));
+ function swap(html,final){w.classList.add('out');timers.push(setTimeout(function(){w.classList.remove('out');w.classList.add('pre');wt.innerHTML=html;void w.offsetWidth;w.classList.remove('pre');if(final)w.classList.add('final');},450));}
+ var STEP=1050,t=1150;
+ for(var i=1;i<words.length;i++){(function(i){timers.push(setTimeout(function(){swap(words[i])},t))})(i);t+=STEP;}
+ timers.push(setTimeout(function(){swap('<span class="ev">Everything</span> Health'+SPARK,true)},t+150));
+ timers.push(setTimeout(finish,t+150+3600));
  ['click','keydown','wheel','touchstart'].forEach(function(e){window.addEventListener(e,finish,{passive:true})});
 })();
 </script></body></html>
